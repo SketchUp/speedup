@@ -22,6 +22,7 @@ To make it easier for SketchUp extension developers this extension bundles pre-c
 
 | SketchUp | Ruby | ruby-prof (Win) | ruby-prof (Mac) |
 | --- | --- | --- | --- |
+| SU2024.0+ | 3.2.2+ | 1.6.3 | 1.6.3 |
 | SU2021.1+ | 2.7.2+ | 1.4.3 | 1.4.3 |
 | SU2021.0 | 2.7.1 | [bugged](https://bugs.ruby-lang.org/issues/17152) | [bugged](https://bugs.ruby-lang.org/issues/17152) |
 | SU2019.0+ | 2.5+ | 1.4.3 | 1.4.3 |
